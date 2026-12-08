@@ -35,3 +35,33 @@ Sin embargo, muchas personas no llevan un registro organizado de sus movimientos
 Aunque existen aplicaciones financieras, algunas pueden resultar complicadas de utilizar o no permiten adaptar su apariencia y herramientas a las preferencias de cada persona.
 
 Por esta razón, se propone desarrollar MyFinance, una aplicación que permita llevar un control de las finanzas personales desde un solo lugar, facilitando el registro de ingresos y gastos, la organización de presupuestos y el seguimiento de metas financieras.
+
+# Objetivo General:
+
+Desarrollar una aplicación web mediante Python y Streamlit que permita administrar las finanzas personales a través del registro de ingresos, gastos, presupuestos, ahorros y deudas, incorporando herramientas de análisis y opciones de personalización.
+
+# Objetivos específicos:
+
+Desarrollar un sistema para registrar y organizar ingresos y gastos personales.
+
+Implementar un apartado para administrar diferentes cuentas financieras.
+
+Crear herramientas para establecer presupuestos y controlar los gastos por categoría.
+
+Incorporar un módulo para establecer y dar seguimiento a metas de ahorro.
+
+Desarrollar un apartado para registrar y administrar deudas.
+
+Implementar un calendario para organizar fechas de pagos y compromisos financieros.
+
+Generar estadísticas sobre los hábitos de consumo mediante gráficas interactivas.
+
+Incorporar recomendaciones financieras basadas en los movimientos registrados.
+
+Permitir la personalización de colores, temas y apariencia de la aplicación.
+
+Utilizar SQLite para almacenar y conservar la información financiera.
+
+Implementar opciones para exportar registros y reportes financieros.
+
+Utilizar GitHub como herramienta de almacenamiento y control de versiones.

@@ -298,3 +298,27 @@ venv\Scripts\activate
 Para instalar las bibliotecas necesarias se utiliza el siguiente comando:
 
 python -m pip install -r requirements.txt
+
+# Ejecución:
+
+Para iniciar la aplicación se utiliza el siguiente comando:
+
+python -m streamlit run app.py
+
+Una vez iniciado Streamlit, la aplicación puede abrirse desde la dirección local que aparecerá en la terminal.
+
+# Referencias:
+
+Python Software Foundation. Documentación de Python. https://docs.python.org/3/
+
+Streamlit. Documentación oficial. https://docs.streamlit.io/
+
+Pandas. Documentación oficial. https://pandas.pydata.org/docs/
+
+Plotly. Documentación oficial. https://plotly.com/python/
+
+SQLite. Documentación oficial. https://www.sqlite.org/docs.html
+
+Pillow. Documentación oficial. https://pillow.readthedocs.io/
+
+GitHub. Documentación oficial. https://docs.github.com/

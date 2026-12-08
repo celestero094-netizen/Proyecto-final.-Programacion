@@ -42,29 +42,29 @@ Desarrollar una aplicación web mediante Python y Streamlit que permita administ
 
 # Objetivos específicos:
 
-Desarrollar un sistema para registrar y organizar ingresos y gastos personales.
+1. Desarrollar un sistema para registrar y organizar ingresos y gastos personales.
 
-Implementar un apartado para administrar diferentes cuentas financieras.
+2. Implementar un apartado para administrar diferentes cuentas financieras.
 
-Crear herramientas para establecer presupuestos y controlar los gastos por categoría.
+3. Crear herramientas para establecer presupuestos y controlar los gastos por categoría.
 
-Incorporar un módulo para establecer y dar seguimiento a metas de ahorro.
+4. Incorporar un módulo para establecer y dar seguimiento a metas de ahorro.
 
-Desarrollar un apartado para registrar y administrar deudas.
+5. Desarrollar un apartado para registrar y administrar deudas.
 
-Implementar un calendario para organizar fechas de pagos y compromisos financieros.
+6. Implementar un calendario para organizar fechas de pagos y compromisos financieros.
 
-Generar estadísticas sobre los hábitos de consumo mediante gráficas interactivas.
+7. Generar estadísticas sobre los hábitos de consumo mediante gráficas interactivas.
 
-Incorporar recomendaciones financieras basadas en los movimientos registrados.
+8. Incorporar recomendaciones financieras basadas en los movimientos registrados.
 
-Permitir la personalización de colores, temas y apariencia de la aplicación.
+9. Permitir la personalización de colores, temas y apariencia de la aplicación.
 
-Utilizar SQLite para almacenar y conservar la información financiera.
+10. Utilizar SQLite para almacenar y conservar la información financiera.
 
-Implementar opciones para exportar registros y reportes financieros.
+11. Implementar opciones para exportar registros y reportes financieros.
 
-Utilizar GitHub como herramienta de almacenamiento y control de versiones.
+12. Utilizar GitHub como herramienta de almacenamiento y control de versiones.
 
 # Solución:
 
@@ -77,3 +77,45 @@ A partir de estos datos, el sistema calcula automáticamente el saldo disponible
 También permite administrar deudas, organizar fechas de pago y consultar estadísticas que muestran cómo se distribuye el dinero.
 
 Finalmente, la aplicación incorpora recomendaciones basadas en los registros financieros y herramientas de personalización para adaptar la apariencia de la plataforma a las preferencias del usuario.
+
+# Características principales:
+
+1. Dashboard financiero:
+
+Presenta un resumen de la situación financiera mediante indicadores de saldo disponible, ingresos, gastos, ahorro y deudas. También permite visualizar gráficas y consultar las últimas transacciones.
+
+2. Registro de ingresos y gastos:
+
+Permite agregar, editar, eliminar y consultar movimientos financieros, organizándolos por categorías, fechas y métodos de pago.
+
+3. Presupuestos:
+
+Permite establecer límites de gasto por categoría y consultar el dinero utilizado y disponible mediante indicadores visuales y barras de progreso.
+
+4. Metas de ahorro:
+
+Permite establecer objetivos financieros, registrar cantidades ahorradas y visualizar el porcentaje de avance para alcanzar cada meta.
+
+5. Control de deudas:
+
+Permite registrar deudas, realizar abonos, consultar saldos pendientes y dar seguimiento a las fechas de vencimiento.
+
+6. Calendario financiero:
+
+Permite organizar pagos, ingresos programados, servicios, suscripciones y otros compromisos financieros.
+
+7. Estadísticas financieras:
+
+Presenta gráficas sobre ingresos, gastos, categorías de consumo, evolución del ahorro y comportamiento financiero.
+
+8. Consejos financieros:
+
+Genera recomendaciones a partir de los movimientos registrados para identificar gastos elevados y oportunidades de ahorro.
+
+9. Personalización:
+
+Permite modificar los colores, temas y apariencia de la aplicación mediante selectores de color y paletas predeterminadas.
+
+10. Exportación de información:
+
+Permite descargar registros financieros y reportes para consultar la información fuera de la aplicación.

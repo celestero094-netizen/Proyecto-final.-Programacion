@@ -223,3 +223,38 @@ Git y GitHub: Control de versiones y almacenamiento del proyecto.
 # Elaboración
 El código de la app lo realizó claude por medio de una api que le proporcionamos nosotras 
 El README fue realizado por nosotras (Celeste y Magdalena)
+
+# Resultados:
+
+- La aplicación permite realizar las siguientes actividades:
+- Registro y consulta de ingresos y gastos.
+- Visualización del saldo disponible.
+- Administración de diferentes cuentas.
+- Creación y seguimiento de presupuestos.
+- Registro de metas de ahorro.
+- Control y seguimiento de deudas.
+- Organización de fechas de pagos mediante un calendario.
+- Análisis de ingresos y gastos mediante gráficas.
+- Generación de recomendaciones financieras.
+- Personalización de colores y apariencia.
+- Exportación de información financiera.
+
+# Conexión entre archivos:
+
+app.py funciona como el archivo principal y conecta los diferentes módulos de la aplicación.
+
+El módulo database/database.py administra la información almacenada en SQLite. A partir de esta conexión, transacciones.py permite registrar los movimientos financieros y cuentas.py administra las cuentas del usuario.
+
+Por otra parte, presupuestos.py, ahorros.py y deudas.py utilizan la información registrada para llevar el control de los compromisos financieros.
+
+El módulo estadisticas.py procesa los datos mediante Pandas y genera las representaciones gráficas utilizando Plotly. Mientras tanto, consejos.py analiza los movimientos para proporcionar recomendaciones y personalizacion.py administra las preferencias visuales.
+
+Finalmente, los módulos de utilidades realizan los cálculos, validaciones y exportaciones necesarias para el funcionamiento general de la aplicación.
+
+# Conclusiones:
+
+El desarrollo de este proyecto permite aplicar conocimientos de programación, bases de datos y análisis de información para atender una necesidad relacionada con la administración del dinero.
+
+La utilización de Python y Streamlit facilita la creación de una aplicación interactiva, mientras que SQLite permite conservar los registros financieros y Pandas y Plotly ayudan a procesar y visualizar la información.
+
+Además, MyFinance busca fomentar una mejor organización financiera, permitiendo que los usuarios conozcan sus hábitos de consumo, establezcan metas de ahorro y tengan un mayor control sobre sus recursos económicos.

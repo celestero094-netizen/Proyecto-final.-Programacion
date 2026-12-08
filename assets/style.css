@@ -3,7 +3,20 @@
    ===================================================================== */
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
 
-html, body, [class*="st-"] {
+html, body, .stApp {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Texto de controles: se aplica a etiquetas concretas para NO sobrescribir
+   la fuente de los iconos Material (chevrons de expanders, flechas, etc.). */
+.stApp p,
+.stApp li,
+.stApp label,
+.stApp input,
+.stApp textarea,
+.stApp select,
+.stApp button,
+[data-testid="stMarkdownContainer"] {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 

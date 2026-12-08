@@ -138,22 +138,24 @@ def garment_card(garment: dict, badge: str | None = None) -> str:
     color_hex = COLOR_SWATCHES.get(garment.get("color", ""), "#FF4D8D")
     category = garment.get("category", "")
     badge_html = f'<span class="fc-card-badge">{esc(badge)}</span>' if badge else ""
-    return f"""
-    <div class="fc-card">
-        {badge_html}
-        <div class="fc-card-img">
-            <img src="data:image/jpeg;base64,{b64}" alt="{esc(garment.get('name', 'Prenda'))}">
-        </div>
-        <div class="fc-card-body">
-            <div class="fc-card-name">{esc(garment.get('name', 'Sin nombre'))}</div>
-            <div class="fc-chips">
-                <span class="fc-chip">{CATEGORY_EMOJIS.get(category, "")} {esc(category)}</span>
-                <span class="fc-chip fc-chip-color"><span class="fc-dot" style="background:{_safe_hex(color_hex)};"></span>{esc(garment.get('color', ''))}</span>
-            </div>
-            <div class="fc-card-meta">{esc(garment.get('style', ''))} · {esc(garment.get('season', ''))}</div>
-        </div>
-    </div>
-    """
+    # Importante: sin líneas vacías; Markdown las interpretaría como fin
+    # del bloque HTML y mostraría el resto como código.
+    return (
+        '<div class="fc-card">'
+        f"{badge_html}"
+        '<div class="fc-card-img">'
+        f'<img src="data:image/jpeg;base64,{b64}" alt="{esc(garment.get("name", "Prenda"))}">'
+        "</div>"
+        '<div class="fc-card-body">'
+        f'<div class="fc-card-name">{esc(garment.get("name", "Sin nombre"))}</div>'
+        '<div class="fc-chips">'
+        f'<span class="fc-chip">{CATEGORY_EMOJIS.get(category, "")} {esc(category)}</span>'
+        f'<span class="fc-chip fc-chip-color"><span class="fc-dot" style="background:{_safe_hex(color_hex)};"></span>{esc(garment.get("color", ""))}</span>'
+        "</div>"
+        f'<div class="fc-card-meta">{esc(garment.get("style", ""))} · {esc(garment.get("season", ""))}</div>'
+        "</div>"
+        "</div>"
+    )
 
 
 def render_piece_grid(garments: list[dict], columns: int = 4, badge_fn=None) -> None:

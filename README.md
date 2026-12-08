@@ -119,3 +119,37 @@ Permite modificar los colores, temas y apariencia de la aplicación mediante sel
 10. Exportación de información:
 
 Permite descargar registros financieros y reportes para consultar la información fuera de la aplicación.
+
+# Metodología:
+
+La aplicación utiliza un sistema de registro, organización y procesamiento de movimientos financieros para calcular diferentes indicadores relacionados con la administración del dinero.
+
+Se consideran principalmente las siguientes operaciones:
+
+Balance mensual:
+
+Permite conocer la diferencia entre los ingresos y los gastos registrados durante un periodo.
+
+Balance = Ingresos - Gastos.
+
+Porcentaje de ahorro:
+
+Permite identificar qué proporción de los ingresos se destina al ahorro.
+
+Porcentaje de ahorro = (Ahorro / Ingresos) × 100.
+
+Control de presupuestos:
+
+Calcula el porcentaje utilizado de cada presupuesto y el dinero que permanece disponible.
+
+Seguimiento de metas:
+
+Calcula el porcentaje de avance de cada objetivo de ahorro de acuerdo con la cantidad acumulada y la cantidad que se desea alcanzar.
+
+Análisis de gastos:
+
+Agrupa los movimientos por categorías para identificar dónde se utiliza una mayor cantidad de dinero.
+
+Los cálculos se realizan mediante funciones programadas en Python, mientras que Pandas permite organizar y procesar la información antes de representarla gráficamente.
+
+Las recomendaciones financieras se generan mediante reglas establecidas en el programa, utilizando los datos registrados por el usuario.

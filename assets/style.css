@@ -1,0 +1,648 @@
+/* =====================================================================
+   FitCheck — diseño juvenil inspirado en apps de moda
+   ===================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+html, body, [class*="st-"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Outfit', 'Inter', sans-serif !important;
+}
+
+.stApp {
+    background:
+        radial-gradient(1100px 560px at 8% -10%, #FFE3EF 0%, rgba(255, 227, 239, 0) 55%),
+        radial-gradient(900px 500px at 100% 0%, #EDE6FF 0%, rgba(237, 230, 255, 0) 50%),
+        #FFF7FB;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1250px;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* ------------------------------------------------------------- sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #FFF0F7 0%, #F7EFFF 100%);
+    border-right: 1px solid #FFD9EA;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNav"] a {
+    border-radius: 14px;
+    font-weight: 600;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarNav"] a:hover {
+    background: #FFE3EF;
+}
+
+.fc-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 4px 16px;
+}
+
+.fc-brand-name {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.9rem;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    background: linear-gradient(120deg, #FF4D8D, #7C5CFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.fc-brand-tag {
+    color: #8B7C9E;
+    font-size: 0.78rem;
+    letter-spacing: 0.03em;
+}
+
+.fc-side-foot {
+    color: #B4A7C4;
+    font-size: 0.72rem;
+    text-align: center;
+    padding: 18px 4px 6px;
+}
+
+/* ---------------------------------------------------------------- hero */
+.fc-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+    padding: 54px 52px;
+    color: #fff;
+    background: linear-gradient(120deg, #FF4D8D 0%, #FF74A6 38%, #7C5CFF 100%);
+    box-shadow: 0 24px 60px rgba(255, 77, 141, 0.25);
+}
+
+.fc-hero::before,
+.fc-hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.fc-hero::before {
+    width: 320px;
+    height: 320px;
+    right: -90px;
+    top: -140px;
+}
+
+.fc-hero::after {
+    width: 220px;
+    height: 220px;
+    right: 150px;
+    bottom: -130px;
+    background: rgba(255, 255, 255, 0.10);
+}
+
+.fc-hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(6px);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.fc-hero h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 800;
+    margin: 18px 0 6px;
+    letter-spacing: -0.02em;
+    line-height: 1;
+}
+
+.fc-hero p {
+    max-width: 640px;
+    font-size: 1.06rem;
+    line-height: 1.55;
+    margin: 0 0 26px;
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.fc-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: relative;
+    z-index: 2;
+}
+
+a.fc-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    color: #E6367B !important;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none !important;
+    font-size: 0.95rem;
+    box-shadow: 0 8px 20px rgba(43, 33, 64, 0.18);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+a.fc-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(43, 33, 64, 0.24);
+}
+
+a.fc-cta.ghost {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff !important;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: none;
+}
+
+a.fc-cta.ghost:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+a.fc-cta.solid {
+    background: linear-gradient(120deg, #FF4D8D, #7C5CFF);
+    color: #fff !important;
+    box-shadow: 0 10px 24px rgba(255, 77, 141, 0.3);
+}
+
+/* -------------------------------------------------------------- bloques */
+.fc-page-head {
+    margin: 4px 0 18px;
+}
+
+.fc-page-head h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #2B2140;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.fc-page-head p {
+    color: #8B7C9E;
+    font-size: 1.02rem;
+    margin: 4px 0 0;
+}
+
+.fc-section {
+    margin: 28px 0 10px;
+}
+
+.fc-section h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #2B2140;
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+.fc-section p {
+    color: #8B7C9E;
+    margin: 4px 0 0;
+    font-size: 0.95rem;
+}
+
+.fc-mini-title {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 1.02rem;
+    color: #2B2140;
+    margin-bottom: 4px;
+}
+
+.fc-list-title {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    color: #2B2140;
+    margin: 6px 0 8px;
+    font-size: 0.98rem;
+}
+
+/* --------------------------------------------------------- estadísticas */
+.fc-stat {
+    background: #fff;
+    border: 1px solid #FFE3EF;
+    border-radius: 22px;
+    padding: 20px 22px;
+    box-shadow: 0 10px 26px rgba(124, 92, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.fc-stat-emoji {
+    font-size: 1.3rem;
+}
+
+.fc-stat-value {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.1rem;
+    font-weight: 800;
+    line-height: 1.1;
+    background: linear-gradient(120deg, #FF4D8D, #7C5CFF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.fc-stat-label {
+    color: #8B7C9E;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* -------------------------------------------------------- feature cards */
+.fc-feature-card {
+    background: #fff;
+    border: 1px solid #FFE3EF;
+    border-radius: 24px;
+    padding: 24px;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(124, 92, 255, 0.07);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.fc-feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(255, 77, 141, 0.16);
+}
+
+.fc-feature-emoji {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #FFE3EF, #EDE6FF);
+    margin-bottom: 14px;
+}
+
+.fc-feature-card h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #2B2140;
+    margin: 0 0 6px;
+}
+
+.fc-feature-card p {
+    color: #7C6E8F;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* ------------------------------------------------------- tarjetas prendas */
+.fc-card {
+    position: relative;
+    background: #fff;
+    border: 1px solid #FFE3EF;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(124, 92, 255, 0.08);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    margin-bottom: 4px;
+}
+
+.fc-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 36px rgba(255, 77, 141, 0.18);
+}
+
+.fc-card-img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #F7EEF5;
+}
+
+.fc-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.fc-card:hover .fc-card-img img {
+    transform: scale(1.04);
+}
+
+.fc-card-body {
+    padding: 12px 14px 15px;
+}
+
+.fc-card-name {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #2B2140;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fc-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 6px;
+}
+
+.fc-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #FFF0F6;
+    color: #D93678;
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    white-space: nowrap;
+    margin: 0 2px 2px 0;
+}
+
+.fc-chip-color {
+    background: #F3EFFF;
+    color: #5B44C7;
+}
+
+.fc-chip-missing {
+    background: #FDE8E8;
+    color: #C0392B;
+}
+
+.fc-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid rgba(43, 33, 64, 0.15);
+}
+
+.fc-card-meta {
+    color: #9A8CAC;
+    font-size: 0.76rem;
+    margin-top: 8px;
+}
+
+.fc-card-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 3;
+    background: rgba(43, 33, 64, 0.82);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    backdrop-filter: blur(4px);
+}
+
+.fc-match {
+    display: inline-block;
+    background: linear-gradient(120deg, #FF4D8D, #7C5CFF);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    box-shadow: 0 6px 14px rgba(124, 92, 255, 0.25);
+}
+
+/* ---------------------------------------------------------------- outfits */
+.fc-outfit-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.fc-outfit-name {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #2B2140;
+}
+
+.fc-outfit-meta {
+    color: #8B7C9E;
+    font-size: 0.82rem;
+    margin-top: 2px;
+}
+
+.fc-outfit-date {
+    color: #B4A7C4;
+    font-size: 0.75rem;
+}
+
+.fc-outfit-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 14px 0 6px;
+}
+
+.fc-strip-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 105px;
+}
+
+.fc-strip-item img {
+    width: 105px;
+    height: 126px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid #FFE3EF;
+    background: #F7EEF5;
+}
+
+.fc-strip-item span {
+    font-size: 0.65rem;
+    color: #8B7C9E;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ----------------------------------------------------------- estados vacíos */
+.fc-empty {
+    text-align: center;
+    padding: 44px 24px;
+    background: #fff;
+    border: 2px dashed #FFD1E3;
+    border-radius: 26px;
+    margin: 8px 0 16px;
+}
+
+.fc-empty-emoji {
+    font-size: 2.4rem;
+}
+
+.fc-empty h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.25rem;
+    color: #2B2140;
+    margin: 8px 0 4px;
+}
+
+.fc-empty p {
+    color: #8B7C9E;
+    margin: 0;
+    font-size: 0.92rem;
+}
+
+/* --------------------------------------------------------------- paletas */
+.fc-palette {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 8px 0 6px;
+}
+
+.fc-swatch {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    border: 1px solid rgba(43, 33, 64, 0.12);
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.35);
+    display: inline-block;
+}
+
+.fc-palette-codes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.fc-swatch-code {
+    width: 46px;
+    font-size: 0.62rem;
+    color: #9A8CAC;
+    text-align: center;
+    letter-spacing: 0.02em;
+}
+
+/* ----------------------------------------------------------- caja de nota */
+.fc-note-box {
+    background: #FFF4F8;
+    border: 1px solid #FFD9EA;
+    color: #6B587B;
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin: 8px 0 16px;
+}
+
+/* ---------------------------------------------------------------- widgets */
+.stButton > button,
+.stFormSubmitButton > button {
+    border-radius: 999px !important;
+    font-weight: 600 !important;
+    border: 1px solid #FFD1E3 !important;
+}
+
+[data-testid="stBaseButton-primary"] {
+    background: linear-gradient(120deg, #FF4D8D, #7C5CFF) !important;
+    color: #fff !important;
+    border: none !important;
+    box-shadow: 0 8px 18px rgba(255, 77, 141, 0.28) !important;
+}
+
+[data-testid="stBaseButton-primary"]:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+[data-testid="stBaseButton-primary"]:disabled {
+    opacity: 0.55 !important;
+}
+
+[data-baseweb="select"] > div,
+[data-baseweb="input"] > div {
+    border-radius: 14px !important;
+}
+
+.stTextInput input,
+.stNumberInput input {
+    border-radius: 12px !important;
+}
+
+[data-testid="stExpander"] details {
+    border-radius: 16px;
+    border: 1px solid #FFE3EF;
+    background: #fff;
+    overflow: hidden;
+}
+
+[data-testid="stExpander"] summary {
+    font-weight: 600;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    border-radius: 18px;
+    border: 2px dashed #FFC7DF;
+    background: #FFF9FC;
+}
+
+[data-testid="stAlert"] {
+    border-radius: 16px;
+}
+
+hr.fc-hr {
+    border: none;
+    border-top: 1px solid #FFE3EF;
+    margin: 26px 0 8px;
+}
+
+/* -------------------------------------------------------------- responsive */
+@media (max-width: 640px) {
+    .fc-hero {
+        padding: 34px 24px;
+        border-radius: 24px;
+    }
+
+    .fc-hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .fc-page-head h1 {
+        font-size: 1.8rem;
+    }
+
+    .fc-section h2 {
+        font-size: 1.3rem;
+    }
+}

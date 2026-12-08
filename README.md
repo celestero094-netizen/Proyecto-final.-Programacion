@@ -1,2 +1,2 @@
 # Proyecto-final.-Programacion
-Proyecto final. Minimos cuadrados. Regresión multiple.
+FitCheck_Tu armario, tu estilo.

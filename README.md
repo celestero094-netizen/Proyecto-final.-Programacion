@@ -258,3 +258,43 @@ El desarrollo de este proyecto permite aplicar conocimientos de programación, b
 La utilización de Python y Streamlit facilita la creación de una aplicación interactiva, mientras que SQLite permite conservar los registros financieros y Pandas y Plotly ayudan a procesar y visualizar la información.
 
 Además, MyFinance busca fomentar una mejor organización financiera, permitiendo que los usuarios conozcan sus hábitos de consumo, establezcan metas de ahorro y tengan un mayor control sobre sus recursos económicos.
+
+# Conclusiones particulares:
+
+Se utilizó Streamlit para desarrollar la interfaz de la aplicación debido a que permite integrar diferentes herramientas interactivas mediante Python. Se implementó SQLite para conservar la información de los usuarios y sus movimientos financieros, evitando que los registros se pierdan al cerrar la aplicación.
+
+Pandas permite organizar y procesar los datos para calcular indicadores financieros, mientras que Plotly facilita la representación gráfica de los ingresos, gastos y ahorros. También se incorporó CSS personalizado para mejorar la presentación visual y permitir que el usuario adapte los colores y temas de la aplicación.
+
+Estas herramientas permiten integrar el registro de información, los cálculos financieros y la visualización de resultados en una sola plataforma, buscando que la administración de las finanzas personales sea más sencilla y accesible.
+
+# Cómo ejecutarlo:
+
+Requisitos:
+
+Para ejecutar el proyecto se necesita:
+
+Python 3.10 o superior.
+
+Las bibliotecas indicadas en requirements.txt.
+
+Visual Studio Code o una terminal de comandos.
+
+Una computadora con acceso a internet para instalar las dependencias.
+
+# Instalación:
+
+Primero se debe descargar o clonar el repositorio desde GitHub.
+
+Posteriormente, se debe abrir la carpeta principal del proyecto en Visual Studio Code o en una terminal.
+
+Se recomienda crear un entorno virtual mediante el siguiente comando:
+
+python -m venv venv
+
+Para activar el entorno virtual en Windows:
+
+venv\Scripts\activate
+
+Para instalar las bibliotecas necesarias se utiliza el siguiente comando:
+
+python -m pip install -r requirements.txt

@@ -65,3 +65,15 @@ Utilizar SQLite para almacenar y conservar la información financiera.
 Implementar opciones para exportar registros y reportes financieros.
 
 Utilizar GitHub como herramienta de almacenamiento y control de versiones.
+
+# Solución:
+
+El funcionamiento comienza cuando el usuario registra sus cuentas y movimientos financieros, indicando si corresponden a ingresos o gastos, así como su cantidad, categoría, descripción y fecha.
+
+Posteriormente, la aplicación almacena la información en una base de datos SQLite, permitiendo consultar y actualizar los registros cuando sea necesario.
+
+A partir de estos datos, el sistema calcula automáticamente el saldo disponible, los ingresos y gastos del periodo, así como los avances de los presupuestos y metas de ahorro.
+
+También permite administrar deudas, organizar fechas de pago y consultar estadísticas que muestran cómo se distribuye el dinero.
+
+Finalmente, la aplicación incorpora recomendaciones basadas en los registros financieros y herramientas de personalización para adaptar la apariencia de la plataforma a las preferencias del usuario.

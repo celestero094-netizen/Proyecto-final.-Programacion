@@ -12,7 +12,11 @@ Además, incorpora opciones de personalización para que cada usuario pueda eleg
 
 # MYFINANCE: APLICACIÓN WEB PARA LA ADMINISTRACIÓN Y CONTROL DE FINANZAS PERSONALES.
 
-Proyecto académico.
+Proyecto final.
+
+# Integrantes: 
+Celeste López Rodríguez 
+María Magdalena Sánchez Nicasio
 
 # Lenguaje:
 
@@ -153,3 +157,69 @@ Agrupa los movimientos por categorías para identificar dónde se utiliza una ma
 Los cálculos se realizan mediante funciones programadas en Python, mientras que Pandas permite organizar y procesar la información antes de representarla gráficamente.
 
 Las recomendaciones financieras se generan mediante reglas establecidas en el programa, utilizando los datos registrados por el usuario.
+
+# Herramientas utilizadas:
+
+Python: Lenguaje principal de programación.
+
+Streamlit: Desarrollo de la interfaz web interactiva.
+
+Pandas: Organización, procesamiento y análisis de información financiera.
+
+SQLite: Almacenamiento de los registros financieros.
+
+Plotly: Elaboración de gráficas interactivas.
+
+Pillow: Procesamiento de imágenes.
+
+CSS: Personalización del diseño y apariencia de la aplicación.
+
+Visual Studio Code: Edición y ejecución del código.
+
+Git y GitHub: Control de versiones y almacenamiento del proyecto.
+
+# Organización del código:
+
+- El proyecto está dividido en diferentes archivos y módulos que cumplen funciones específicas:
+
+- app.py: Contiene la interfaz principal desarrollada en Streamlit y permite la navegación entre las diferentes secciones de MyFinance.
+
+- database/database.py: Administra la conexión con SQLite y las operaciones para guardar, consultar, actualizar y eliminar información.
+
+- modules/dashboard.py: Presenta el resumen financiero del usuario mediante indicadores y gráficas.
+
+- modules/transacciones.py: Permite registrar, editar, eliminar y consultar ingresos y gastos.
+
+- modules/cuentas.py: Administra las diferentes cuentas financieras del usuario.
+
+- modules/presupuestos.py: Contiene las funciones para establecer límites de gasto y consultar el avance de los presupuestos.
+
+- modules/ahorros.py: Permite crear metas financieras y dar seguimiento a las cantidades ahorradas.
+
+- modules/deudas.py: Administra las deudas, abonos y saldos pendientes.
+
+- modules/calendario.py: Organiza los compromisos financieros y las fechas de pago.
+
+- modules/estadisticas.py: Procesa la información financiera y genera las gráficas.
+
+- modules/consejos.py: Genera recomendaciones financieras a partir de los movimientos registrados.
+
+- modules/personalizacion.py: Administra las preferencias de colores, temas y apariencia.
+
+- utils/calculos.py: Contiene las operaciones matemáticas utilizadas para calcular balances e indicadores financieros.
+
+- utils/validaciones.py: Comprueba los datos ingresados para evitar registros incorrectos.
+
+- utils/exportaciones.py: Permite generar archivos descargables con la información financiera.
+
+- assets/styles.css: Contiene los estilos visuales personalizados de la aplicación.
+
+- assets/images/: Almacena los recursos gráficos utilizados en la interfaz.
+
+- requirements.txt: Registra las bibliotecas necesarias para ejecutar el proyecto.
+
+- README.md: Contiene la descripción técnica del proyecto e instrucciones de instalación y ejecución.
+
+# Elaboración
+El código de la app lo realizó claude por medio de una api que le proporcionamos nosotras 
+El README fue realizado por nosotras (Celeste y Magdalena)
